@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios de Fluxo de Controle</title>
+</head>
+<body>
+    <script>
+function exercicio1() {
+    let idade = parseInt(prompt("Digite a idade:"));
+    if (idade >= 18) {
+        alert("Maior de idade");
+    } else {
+        alert("Menor de idade");
+    }
+}
+function exercicio2() {
+    let numero = parseInt(prompt("Digite um número:"));
+    if (numero % 3 === 0) {
+        alert("É múltiplo de 3");
+    } else {
+        alert("Não é múltiplo de 3");
+    }
+}
+function exercicio3() {
+    let num1 = parseInt(prompt("Digite o primeiro número:"));
+    let num2 = parseInt(prompt("Digite o segundo número:"));
+    if (num1 > num2) {
+        alert("O maior é " + num1);
+    } else {
+        alert("O maior é " + num2);
+    }
+}
+function exercicio4() {
+    let numero = parseInt(prompt("Digite um número:"));
+    if (numero > 0) {
+        alert("Positivo");
+    } else if (numero < 0) {
+        alert("Negativo");
+    } else {
+        alert("Zero");
+    }
+}
+function exercicio5() {
+    let nota = parseFloat(prompt("Digite a nota:"));
+    alert(nota >= 6 ? "Aprovado" : "Reprovado");
+}
+function exercicio6() {
+    let opcao = prompt("Escolha uma opção: Início, Ajuda, Sair");
+    switch (opcao.toLowerCase()) {
+        case "início":
+            alert("Página inicial");
+            break;
+        case "ajuda":
+            alert("Ajuda solicitada");
+            break;
+        case "sair":
+            alert("Saindo...");
+            break;
+        default:
+            alert("Opção inválida");
+    }
+}
+function exercicio7() {
+    let i = 1;
+    while (i <= 5) {
+        alert(i);
+        i++;
+    }
+}
+function exercicio8() {
+    let i = 10;
+    do {
+        alert(i);
+        i--;
+    } while (i >= 1);
+}
+function exercicio9() {
+    for (let i = 0; i <= 10; i += 2) {
+        alert(i);
+    }
+}
+function exercicio10() {
+    let soma = 0;
+    for (let i = 1; i <= 100; i++) {
+        soma += i;
+    }
+    alert("Soma: " + soma);
+}
+function exercicio11() {
+    let frutas = ["maçã", "banana", "laranja"];
+    for (let i = 0; i < frutas.length; i++) {
+        alert(frutas[i]);
+    }
+}
+function exercicio12() {
+    let nomes = ["João", "Maria", "Pedro"];
+    for (let nome of nomes) {
+        alert(nome);
+    }
+}
+function exercicio13() {
+    let pessoa = { nome: "João", idade: 25, cidade: "São Paulo" };
+    for (let chave in pessoa) {
+        alert(chave + ": " + pessoa[chave]);
+    }
+}
+function exercicio14() {
+    for (let i = 1; i <= 5; i++) {
+        if (i === 3) continue;
+        alert(i);
+    }
+}
+function exercicio15() {
+    for (let i = 1; i <= 10; i++) {
+        alert(i);
+        if (i === 7) break;
+    }
+}
+function exercicio16() {
+    let idade = parseInt(prompt("Digite a idade:"));
+    if (idade <= 12) {
+        alert("Criança");
+    } else if (idade <= 17) {
+        alert("Adolescente");
+    } else if (idade <= 59) {
+        alert("Adulto");
+    } else {
+        alert("Idoso");
+    }
+}
+function exercicio17() {
+    let nomes = ["João", "Maria", "Pedro"];
+    for (let nome of nomes) {
+        alert(nome + " tem " + nome.length + " letras");
+    }
+}
+function exercicio18() {
+    let objeto = { a: 1, b: "string", c: true };
+    let count = 0;
+    for (let chave in objeto) {
+        count++;
+        alert("Tipo de " + chave + ": " + typeof objeto[chave]);
+    }
+    alert("Total de propriedades: " + count);
+}
+function exercicio19() {
+    let palavra = prompt("Digite uma palavra:").toLowerCase();
+    let letras = {};
+    let isIsograma = true;
+    for (let letra of palavra) {
+        if (letras[letra]) {
+            isIsograma = false;
+            break;
+        }
+        letras[letra] = true;
+    }
+    alert(isIsograma ? "É um isograma" : "Não é um isograma");
+}
+menu();
+        function menu() {
+            while (true) {
+                alert("\nMenu de Exercícios:");
+                alert("1. Exercício: Verificar maior de idade");
+                alert("2. Exercício: Múltiplo de 3");
+                alert("3. Exercício: Maior entre dois números");
+                alert("4. Exercício: Determinar se um número é positivo, negativo ou zero");
+                alert("5. Exercício: Classificar nota com operador ternário");
+                alert("6. Exercício: Simular um menu simples");
+                alert("7. Exercício: Contar de 1 a 5");
+                alert("8. Exercício: Contar de 10 a 1");
+                alert("9. Exercício: Imprimir números pares de 0 a 10");
+                alert("10. Exercício: Somar todos os números de 1 a 100");
+                alert("11. Exercício: Imprimir os elementos de um array");
+                alert("12. Exercício: Listar nomes com");
+                alert("13. Exercício: Exibir propriedades e valores de um objeto");
+                alert("14. Exercício: Pular número específico ");
+                alert("15. Exercício: Parar contagem ao encontrar um número específico");
+                alert("16. Exercício: Classificar faixa etária");
+                alert("17. Exercício: Imprimir os nomes e tamanhos de uma lista de nomes");
+                alert("18. Exercício: Contar quantas propriedades um objeto tem e listar os tipos dos valores");
+                alert("19. Exercício: Isograma (sem letras repetidas)");
+                alert("20. Exercício: Menu");
+                alert("0. Sair");
+                let opcao = prompt("Escolha um exercício (0 para sair):");
+                switch (opcao) {
+                    case "1": exercicio1(); break;
+                    case "2": exercicio2(); break;
+                    case "3": exercicio3(); break;
+                    case "4": exercicio4(); break;
+                    case "5": exercicio5(); break;
+                    case "6": exercicio6(); break;
+                    case "7": exercicio7(); break;
+                    case "8": exercicio8(); break;
+                    case "9": exercicio9(); break;
+                    case "10": exercicio10(); break;
+                    case "11": exercicio11(); break;
+                    case "12": exercicio12(); break;
+                    case "13": exercicio13(); break;
+                    case "14": exercicio14(); break;
+                    case "15": exercicio15(); break;
+                    case "16": exercicio16(); break;
+                    case "17": exercicio17(); break;
+                    case "18": exercicio18(); break;
+                    case "19": exercicio19(); break;
+                    case "20": exercicio20(); break;
+                    case "0": alert("Saindo..."); return;
+                    default: alert("Opção inválida. Tente novamente.");
+                }
+            }
+        }
+        menu();
+    </script>
+</body>
+</html>
